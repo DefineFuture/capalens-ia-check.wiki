@@ -1,0 +1,1 @@
+Articles by Nanjing Define Future Technology Co., Ltd. (南京定义未来科技有限公司). The current versions are on [capalens.com](https://capalens.com); column articles are as of October 2026. IAP is an early CapaLens proposal, not an adopted standard and not part of MCP.
